@@ -1,0 +1,279 @@
+/*reset*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*variable*/
+:root{
+  --couleur-fond: #F4F1EC;
+  --couleur-surface: #FFFFFF;
+  --couleur-texte: #1F1B17;
+  --couleur-texte-doux: #6B6259;
+  --couleur-accent: #C2502E;
+  --couleur-foncé: #1F1B17;
+  --couleur-texte-clair: #F4F1EC;
+  --police-titre: 'Fraunces', serif;
+  --police-texte: 'Inter', sans-serif;
+}
+
+/*fond et titre*/
+
+body{
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  line-height: 1.6;
+}
+
+h1,h2,h3{
+  font-family: var(--police-titre);
+  line-height: 1.2;
+}
+
+/*media queries*/
+@media (max-width: 768px){
+  .produit .contenu{
+    flex-direction: column;
+  }
+}
+
+/*en tete*/
+header{
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--couleur-foncé);
+  gap: 3rem;
+  padding: 2rem;
+}
+
+.logo{
+  color: var(--couleur-texte-clair);
+  font-size: 3rem;
+  font-family: var(--police-titre);
+  cursor: pointer;
+}
+
+header ul{
+  display: flex;
+  gap: 2rem;
+  list-style-type: none;
+  padding: 2rem;
+}
+
+header ul a{
+  text-decoration: none;
+  color: var(--couleur-texte-clair);
+}
+
+header ul a:hover{
+  text-decoration: underline;
+}
+/*hero*/
+
+/*galerie*/
+
+.contenu{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.produit .contenu{
+  display: flex;
+  gap: 4rem;
+}
+.produit{
+  background-color: var(--couleur-fond);
+}
+
+
+
+.produit > article{
+  flex: 1;
+}
+
+.galerie img {
+  width: 100%;
+  height: auto;
+}
+
+.galerie{
+  flex: 1;
+}
+
+
+.vignettes{
+  display: flex;
+  gap: 2rem;
+}
+
+.vignettes{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+/*bloc achat*/
+
+.etiquette{
+  border: 2px solid var(--couleur-accent);
+  border-radius: 8px;
+  background-color: var(--couleur-accent);
+  padding: 0.2rem 2rem;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.description-achat{
+  color: var(--couleur-texte-doux);
+}
+
+.prix{
+  font-family: var(--police-titre);
+  font-size: 3rem;
+}
+
+.bloc-achat ul{
+  list-style-type: none;
+}
+
+.panier{
+  background-color: var(--couleur-accent);
+  color: white;
+  border-radius: 8px;
+  border: 2px solid var(--couleur-accent);
+  padding: 0.5rem 2rem;
+  margin-bottom: 0.2rem;
+  margin-top: 2rem;
+}
+
+.panier:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+
+}
+
+
+.retour{
+  color: var(--couleur-texte-doux);
+  font-size: 12px;
+}
+
+/*pastille*/
+
+.couleur{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.pastille{
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: inline-block;
+
+}
+
+.pastille-nuit{
+  background-color: #2B3A4A;
+}
+
+.pastille-sable{
+  background-color: #D8C3A5;
+}
+
+.pastille-ardoise{
+  background-color: #5C5C5C;
+}
+
+/*caracteristiques*/
+.caracteristiques h2{
+  text-align: center;
+  padding-bottom: 1rem;
+  padding-top: 3rem;
+  color: var(--couleur-texte-doux);
+  font-size: 2rem;
+}
+
+.cartes{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px, 1fr));
+  gap: 2rem;
+  padding-bottom: 3rem;
+  margin: 3rem;
+}
+
+.carte{
+  background-color: var(--couleur-surface);
+  border-radius: 10px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.chiffre{
+  font-size: 40px;
+  font-family: var(--police-titre);
+}
+
+.libelle{
+  color: var(--couleur-texte-doux);
+}
+
+/*description*/
+.description h2{
+  text-align: center;
+  padding-bottom: 2rem;
+  font-size: 2rem;
+  color: var(--couleur-texte-doux);
+}
+
+.description article{
+  line-height: 1.9;
+  color: var(--couleur-texte);
+}
+
+
+
+/*boite*/
+.dans-la-boite h2{
+  text-align: center;
+  color: var(--couleur-texte-doux);
+  font-size: 2rem;
+}
+
+.dans-la-boite ul{
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.dans-la-boite li{
+  margin-bottom: 0.5rem;
+}
+
+/*footer*/
+
+footer{
+  background-color: var(--couleur-foncé);
+  color: var(--couleur-texte-clair);
+  text-align: center;
+}
+
+footer a{
+  color: var(--couleur-texte-clair);
+  text-decoration: none;
+  
+}
+
+.lien-footer{
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.lien-footer a:hover{
+  text-decoration: underline;
+}
